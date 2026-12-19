@@ -905,7 +905,7 @@ dependencies = [
 
 [[package]]
 name = "openstack-cyborg"
-version = "2026.2.0"
+version = "17.0.1"
 dependencies = [
  "chrono",
  "openstack-core",
