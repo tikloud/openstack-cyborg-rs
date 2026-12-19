@@ -1,0 +1,11 @@
+{
+  "repository": "gtema/openstack",
+  "ref": "main",
+  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "source_dir": "openstack_types/data/accelerator",
+  "source_path": "openstack_types/data/accelerator/v2.3.yaml",
+  "versioned": true,
+  "sha256": "4bf5bcb17def067d68499e39c321191c8466a111e876e58049805bab3eda57d3",
+  "spec_version": "2.3",
+  "title": "OpenStack Accelerator API"
+}
