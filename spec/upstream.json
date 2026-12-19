@@ -1,7 +1,7 @@
 {
   "repository": "gtema/openstack",
   "ref": "main",
-  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "commit": "00e651b25584e1a66b25193a868205767d21a9aa",
   "source_dir": "openstack_types/data/accelerator",
   "source_path": "openstack_types/data/accelerator/v2.3.yaml",
   "versioned": true,
